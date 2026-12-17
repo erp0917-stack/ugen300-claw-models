@@ -1,0 +1,6 @@
+This repository redistributes a modified form of Qwen3Guard-Gen-0.6B.
+
+Original work: Qwen3Guard-Gen-0.6B, Copyright Alibaba Cloud (Qwen Team), licensed under the Apache License 2.0.
+https://huggingface.co/Qwen/Qwen3Guard-Gen-0.6B
+
+Changes: converted to ONNX format and quantized to 4-bit (GPTQ) for offline use in ASUS UGen300 Claw. No retraining.
